@@ -1,0 +1,684 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.fbanner {
+    background-image: url(../../picture/images/banner-bk.jpg);
+    background-size: cover;
+    height: auto;
+    width: 100%;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    align-items: start;
+    flex-direction: column;
+    color: white;    
+}
+
+.fheader:nth-child(1) {
+    margin-top: 3vh;
+    width: 100%;
+}
+
+.flogo {
+    height: 100px;
+    width: auto;
+    margin-left: 5vw;
+}
+
+.eaccess {
+    margin-left: 70%;
+    text-decoration: none;
+    color: white;
+}
+
+.fhero {
+    margin-left: 5vw;
+    margin-bottom: 5vh;
+    font-size: 4rem;
+    width: 35%;
+}
+
+.ftext {
+    margin-left: 5vw;
+    width: 35%;
+    margin-bottom: 5vh;
+}
+
+.fbutton {
+    margin-left: 5vw;
+    margin-bottom: 5vh;
+    padding: 15px 40px;
+    background-color: #00ffad;
+    border-radius: 30vw;
+    border: none;
+}
+
+.fbutton a {
+    font-size: 1rem;
+    font-weight: bolder;
+    text-decoration: none;
+    color: black;
+}
+
+.wcus {
+    height: auto;
+    width: 100%;
+}
+
+.wsmart {
+    gap: 5px;
+    width: 100%;
+    margin-top: 10vh;
+}
+
+.wstitle {
+    text-align: center;
+    font-size: 3rem;
+    width: 100%;
+}
+
+.wsucontainer {
+    display: flex;
+    gap: 20px;
+    align-content: stretch;
+    align-items: stretch;
+    justify-content: center;
+} 
+
+.wsuitem {
+    text-align: center;
+    justify-items: center;
+}
+
+.wsuitem h2 {
+    margin-bottom: 5px;
+}
+
+.wsuitem p {
+    width: 60%;
+}
+
+.diagonal-section {
+    position: relative;
+    overflow: hidden;
+    padding: 100px 0;
+    z-index: 0;
+}
+
+.diagonal-section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #00f7b2; 
+    clip-path: polygon(0 55%, 100% 20%, 100% 100%, 0 100%);
+    z-index: -1;
+}
+
+.wtakec {
+    margin-top: 10vh;
+    margin-bottom: 10vh;
+    width: 100%;
+    display: flex;
+    gap: 20px;
+    flex-direction: row;
+}
+
+.wtake {
+    margin-left: 10vw;
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+}
+
+.wtake h1 {
+    font-size: 3rem;
+}
+
+.wtake p {
+    width: 60%;
+    margin-bottom: 5vh;
+}
+
+.wtakeb {
+    border-radius: 30vw;
+    border: none;
+    width: 150px;
+    padding: 15px;
+    background-color: #182540;
+}
+
+.wtakeb a {
+    font-size: 1rem;
+    text-decoration: none;
+    color: #ffff;
+    font-weight: bolder;
+}
+
+.wtakeimg {
+    align-content: center;
+    width: 60%;
+    height: 100%;
+}
+
+.wtakeimg img {
+    width: 30vw;
+    height: auto;
+}
+
+.wsafec {
+    margin-top: 10vh;
+    margin-bottom: 10vh;
+    width: 100%;
+    display: flex;
+    gap: 20px;
+    flex-direction: row-reverse;
+}
+
+.wsafe {
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+    margin-left: 5vw;
+}
+
+.wsafe h1 {
+    font-size: 3rem;
+}
+
+.wsafe p {
+    width: 80%;
+    margin-bottom: 3vh;
+}
+
+.wsafe button {
+    border: none;
+    border-radius: 30vw;
+    background-color: #182540;
+    width: 150px;
+    height: 50px;
+}
+
+.wsafe button a {
+    font-size: 1rem;
+    text-decoration: none;
+    color: #ffff;
+    font-weight: bolder;
+}
+
+.wsafeimg {
+    align-content: center;
+    width: 60%;
+    height: 100%;
+    margin-left: 15vw;
+}
+
+.wsafeimg img {
+    width: 40vw;
+    height: auto;
+}
+
+.pricing {
+    margin-top: 10vh;
+    width: 100%;
+    height: auto;
+}
+
+.ptitle {
+    text-align: center;
+    font-size: 2rem;
+}
+
+.pricing-items {
+    margin-top: 5vh;
+    display: flex;
+    gap: 20px;
+    align-items: stretch;
+    justify-content: start;
+    flex-wrap: nowrap;
+    align-content: stretch;
+    justify-content: center;
+}
+
+.item:nth-child(1),
+.item:nth-child(2),
+.item:nth-child(3) {
+    width: 25%;
+    height: 65vh;
+    text-align: center;
+}
+
+.item:nth-child(1) h1 {
+    margin-top: 2vh;
+}
+
+.item:nth-child(1) .price {
+    width: auto;
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+    gap: 10px;
+    font-weight: bold;
+}
+
+.item:nth-child(1) .price .pnumber {
+    font-size: rem;
+    font-weight: bolder;
+}
+
+.item:nth-child(1) .price p {
+    font-weight: bold;
+}
+
+.item:nth-child(1) p {
+    font-weight: lighter;
+    margin-bottom: 2vh;
+}
+
+.item:nth-child(1) button {
+    margin-top: 3vh;
+    border-radius: 20vw;
+    width: 10vw;
+    height: 5vh;
+    background: none;
+}
+
+.item:nth-child(1) a {
+    text-decoration: none;
+    color: black;
+    font-size: 1rem;
+    font-weight: bolder;
+}
+
+.item:nth-child(2) {
+    color: white;
+    background-color: #182540;
+}
+.item:nth-child(2) h1 {
+    margin-top: 2vh;
+}
+
+.item:nth-child(2) .price {
+    width: auto;
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+    gap: 15px;
+    font-weight: bold;
+}
+
+.item:nth-child(2) .price .pnumber {
+    font-size: 5rem;
+    font-weight: bolder;
+}
+
+.item:nth-child(2) .price p {
+    font-weight: bold;
+}
+
+.item:nth-child(2) p {
+    font-weight: lighter;
+    margin-bottom: 2vh;
+}
+
+.item:nth-child(2) button {
+    margin-top: 3vh;
+    border-radius: 20vw;
+    width: 10vw;
+    height: 5vh;
+    background-color: #00ffad;
+    border: none;
+}
+
+.item:nth-child(2) a {
+    text-decoration: none;
+    color: black;
+    font-size: 1rem;
+    font-weight: bolder;
+}
+
+.item:nth-child(3) h1 {
+    margin-top: 2vh;
+    font-size: 1rem;
+}
+
+.item:nth-child(3) .price {
+    width: auto;
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+    gap: 10px;
+    font-weight: bold;
+}
+
+.item:nth-child(3) .price .pnumber {
+    font-size: 5rem;
+    font-weight: bolder;
+}
+
+.item:nth-child(3) .price p {
+    font-weight: bold;
+}
+
+.item:nth-child(3) p {
+    font-weight: lighter;
+    margin-bottom: 2vh;
+}
+
+.item:nth-child(3) button {
+    margin-top: 3vh;
+    border-radius: 20vw;
+    width: 10vw;
+    height: 5vh;
+    background: none;
+}
+
+.item:nth-child(3) a {
+    text-decoration: none;
+    color: black;
+    font-size: 1rem;
+    font-weight: bolder;
+}
+
+.companies {
+    margin-top: 10vh;
+    height: auto;
+    padding: 5vh 0 5vh 0;
+    width: 100%;
+    background-color: #eceeef;
+}
+
+.ccontainer {
+    height: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.contactc {
+    background-image: url(../../picture/images/contact-bk.jpg);
+    width: 100%;
+    height: auto;
+    display: flex;
+    gap: 20px;
+    color: white;
+}
+
+.contact {
+    margin-top: 15vh;
+    margin-left: 10vw;
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+    margin-bottom: 20vh;
+}
+
+.contact h1 {
+    font-size: 4rem;
+    margin-bottom: 3vh;
+    width: 30vw;
+}
+
+.contact p {
+    width: 60%;
+    margin-bottom: 3vh;
+}
+
+.cinfo {
+    width: 100%;
+}
+
+.cinfo p {
+    margin-bottom: 2vh;
+}
+
+.cformc {
+    display: flex;
+    gap: 20px;
+    flex-direction: row;
+    flex-wrap: wrap;
+    height: 15vw;
+}
+
+.fsfields:nth-child(1)  {
+    margin-top: 15vh;
+    width: 100%;
+    height: 15vh;
+    align-self: stretch;
+    display: flex;
+    gap: 2vw;
+}
+
+.fsfield {
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+    height: 10vh;
+}
+
+.fsfield span {
+    color: #00ffad;
+}
+
+.fsfield input {
+    border-color: #00ffad;
+    background: none;
+    color: white;
+    height: 4vh;
+    width: 21vw;
+}
+
+.sdfield {
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+    height: 10vh;
+}
+
+.sdfield span {
+    color: #00ffad;
+}
+
+.sdfield input {
+    border-color: #00ffad;
+    background: none;
+    color: white;
+    height: 4vh;
+    width: 22vw;
+}
+
+.fmessage {
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+    color: #00ffad;
+    width: 100%;
+}
+
+.fmessage span {
+    width: 10%;
+}
+
+.fmessage input {
+    border-color: #00ffad;
+    background: none;
+    color: white;
+    height: 15vh;
+    width: 45vw;
+}
+
+.cformc button {
+    border-radius: 30vw;
+    border: none;
+    background-color: #00ffad;
+    width: 45vw;
+    height: 5vh;
+}
+
+.cformc button a {
+    color: black; 
+    font-weight: bolder;
+    text-decoration: none;
+}
+
+.footer {
+    background-color: #182540;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 5vw;
+    font-size: 0.9rem;
+}
+
+.footer-left {
+    font-weight: 400;
+}
+
+.footer-right {
+    display: flex;
+    gap: 1rem;
+}
+
+.social-icon {
+    background-color: white;
+    border-radius: 50%;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 28px;
+    height: 28px;
+    text-decoration: none;
+}
+
+.social-icon svg {
+    display: block;
+}
+
+.social-icon:hover {
+    background-color: #00ffad;
+}
+
+@media (max-width: 1024px) {
+    .fhero, .ftext {
+        width: 70%;
+    }
+    .wsucontainer {
+        flex-wrap: wrap;
+    }
+    .wtakec, .wsafec {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .wtakeimg img, .wsafeimg img {
+        width: 60%;
+    }
+    .pricing-items {
+        flex-wrap: wrap;
+    }
+    .item {
+        width: 40% !important;
+        height: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .fheader {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .eaccess {
+        margin-left: 0;
+        margin-top: 1rem;
+    }
+    .fhero, .ftext {
+        width: 90%;
+        font-size: 2rem;
+    }
+    .ftext {
+        font-size: 1rem;
+    }
+    .fbutton {
+        margin-left: 0;
+    }
+    .wsucontainer {
+        flex-direction: column;
+        gap: 2rem;
+    }
+    .wtakec, .wsafec {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .wtake p, .wsafe p {
+        width: 90%;
+    }
+    .wtakeimg img, .wsafeimg img {
+        width: 80%;
+    }
+    .pricing-items {
+        flex-direction: column;
+        align-items: center;
+    }
+    .item {
+        width: 80% !important;
+        height: auto;
+    }
+    .companies img {
+        width: 40%;
+        margin: 10px 0;
+    }
+    .contactc {
+        flex-direction: column;
+        align-items: center;
+    }
+    .contact h1 {
+        font-size: 2rem;
+        width: auto;
+    }
+    .cformc {
+        width: 90%;
+        flex-direction: column;
+        height: auto;
+    }
+    .fsfields, .fmessage {
+        width: 100%;
+    }
+    .fsfield input, .sdfield input, .fmessage input {
+        width: 100%;
+    }
+    .cformc button {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .fhero {
+        font-size: 1.8rem;
+    }
+    .ftext {
+        font-size: 0.9rem;
+    }
+    .wtake h1, .wsafe h1 {
+        font-size: 1.5rem;
+    }
+    .wtake p, .wsafe p {
+        font-size: 0.9rem;
+    }
+    .pricing-items .item h1 {
+        font-size: 1.2rem;
+    }
+    .price .pnumber {
+        font-size: 2rem;
+    }
+}
